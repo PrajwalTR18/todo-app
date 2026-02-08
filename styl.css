@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.3s ease;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  width: 330px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #4f46e5;
+}
+
+.dark-btn {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.input-box {
+  display: flex;
+  gap: 6px;
+  margin: 15px 0;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+.task-list {
+  padding: 0;
+  margin-top: 15px;
+}
+
+.task-list li {
+  list-style: none;
+  background: #f1f5f9;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  animation: slideIn 0.3s ease;
+}
+
+.task-list li.done span:first-child {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ✨ Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  background: #0f172a;
+}
+
+body.dark .container {
+  background: #1e293b;
+  color: white;
+}
+
+body.dark h1 {
+  color: #a5b4fc;
+}
+
+body.dark input {
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+}
+
+body.dark button {
+  background: #6366f1;
+}
+
+body.dark .task-list li {
+  background: #334155;
+  color: white;
+}
